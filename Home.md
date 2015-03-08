@@ -4,6 +4,12 @@
 
 
 ### Parameters
+
+### AWS
+* Kinesis Stream Name: jawsdays2015
+* S3 Bucket Name: jawsdays2015
+
+#### Sensor Data
 * devicename: Name of the device (String)
 * timestamp:  Epoch time (String)
 * value:      Value sensed by devices (String)
