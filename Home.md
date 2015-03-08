@@ -1,4 +1,6 @@
+### Topology
 
+![HandsOn Architecture](https://s3-ap-northeast-1.amazonaws.com/hideyypub/handson-architecture.png)
 
 
 ### Parameters
